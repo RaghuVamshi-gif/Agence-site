@@ -1,0 +1,10 @@
+{
+  "description": "Create a professional one-page agency website featuring responsive design, service offerings, testimonials, pricing tiers, and a contact form for client engagement.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
